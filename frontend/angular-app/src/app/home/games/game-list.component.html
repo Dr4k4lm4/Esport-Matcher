@@ -1,0 +1,6 @@
+<div class="games-container">
+  <mat-card *ngFor="let game of games" (click)="openGame(game.route)" class="game-card">
+    <img [src]="game.image" alt="{{ game.name }}" />
+    <mat-card-title>{{ game.name }}</mat-card-title>
+  </mat-card>
+</div>

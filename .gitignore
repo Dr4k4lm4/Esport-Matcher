@@ -1,0 +1,102 @@
+# =========================
+# Git Ignore File
+# =========================
+.env
+
+# =========================
+# Node / Angular
+# =========================
+node_modules/
+dist/
+.angular/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+
+# IDE / OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# =========================
+# Python / FastAPI
+# =========================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.db
+*.sqlite3
+*.log
+*.pot
+*.py[cod]
+*.env
+.env
+venv/
+env/
+.venv/
+ENV/
+
+# =========================
+# PostgreSQL / Database
+# =========================
+*.sql
+*.dump
+*.bak
+*.dbdata
+
+# =========================
+# Docker
+# =========================
+/docker-compose.override.yml
+*.pid
+*.seed
+*.log
+docker-volume/
+db_data/
+__docker_build__/
+
+# =========================
+# System files
+# =========================
+# OneDrive / Windows
+desktop.ini
+ehthumbs.db
+
+# =========================
+# Test / Coverage
+# =========================
+.coverage
+htmlcov/
+.tox/
+.nox/
+.pytest_cache/
+test-results/
+
+# =========================
+# Miscellaneous
+# =========================
+# Secrets / configs
+*.pem
+*.key
+*.crt
+*.cfg
+*.ini
+*.secret
+
+# Ignore local environment configs
+**/local_settings.py
+**/settings_local.py
+
+# =========================
+# Build outputs
+# =========================
+*.out
+*.tmp
+*.temp
+build/
+logs/
+cache/

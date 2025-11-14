@@ -1,0 +1,20 @@
+<header>
+  <h1 [class.clickable]="!isOnHome && isOnProfile" (click)="goToHome()">
+    {{ title }}
+  </h1>
+
+  <!-- Afficher le pseudo comme bouton uniquement sur la home -->
+  <nav *ngIf="isOnHome">
+    <button (click)="goToProfile()">
+      {{ username || 'Profil' }}
+    </button>
+  </nav>
+</header>
+
+<main>
+  <router-outlet></router-outlet>
+</main>
+
+<footer *ngIf="showFooter">
+  <p>© 2025 Esport Matcher</p>
+</footer>

@@ -1,0 +1,19 @@
+<div class="login-container">
+  <form (ngSubmit)="login()">
+    <div class="input-group">
+      <input type="text" placeholder="Nom d'utilisateur" [(ngModel)]="username" name="username" required />
+    </div>
+    <div class="input-group">
+      <input type="password" placeholder="Mot de passe" [(ngModel)]="password" name="password" required />
+    </div>
+    
+    <div *ngIf="errorMessage" class="error">{{ errorMessage }}</div>
+    
+    <button type="submit">Se connecter</button>
+  </form>
+
+  <p class="redirect">
+    Pas encore inscrit ?
+    <a (click)="goToRegister()">Créer un compte</a>
+  </p>
+</div>
